@@ -1,0 +1,11 @@
+# Données réelles : jamais dans le dépôt
+*.ods
+*.xlsx
+
+node_modules/
+.env
+.env.backup
+/dist/
+**/dist/
+data/
+organisation/
